@@ -1,0 +1,18 @@
+5
+20
+Ali Hassan
+Math
+5
+10
+Mona Samy
+Physics
+5
+30
+Youssef Adel
+Math
+5
+25
+Nour Ali
+Chemistry
+9
+19

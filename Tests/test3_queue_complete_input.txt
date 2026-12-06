@@ -1,0 +1,32 @@
+1
+1
+Ahmed Ali
+Math
+1
+2
+Sara Adel
+Physics
+5
+101
+Ali Hassan
+Math
+5
+102
+Mona Samy
+Physics
+5
+103
+Omar Nabil
+Chemistry
+10
+11
+2
+11
+9
+11
+1
+11
+2
+11
+10
+19

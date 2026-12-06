@@ -1,0 +1,40 @@
+1
+1
+Ahmed Ali
+Math
+1
+2
+Sara Adel
+Physics
+5
+10
+Ali Hassan
+Math
+5
+20
+Mona Samy
+Physics
+5
+30
+Omar Khaled
+Math
+5
+40
+Hana Adel
+Physics
+7
+20
+10
+11
+1
+11
+1
+10
+11
+2
+12
+13
+14
+12
+10
+19

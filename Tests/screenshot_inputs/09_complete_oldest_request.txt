@@ -1,0 +1,35 @@
+1
+1
+Ahmed Ali
+Math
+1
+2
+Sara Adel
+Physics
+1
+3
+Omar Khaled
+Math
+1
+4
+Layla Hany
+Biology
+5
+20
+Ali Hassan
+Math
+5
+10
+Mona Samy
+Physics
+5
+30
+Youssef Adel
+Math
+5
+25
+Nour Ali
+Chemistry
+11
+1
+19

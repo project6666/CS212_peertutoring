@@ -1,0 +1,373 @@
+
+========== Peer Tutoring Platform ==========
+--- Tutors ---
+1. Add tutor
+2. Update tutor
+3. Delete tutor
+4. Display tutors
+--- Requests ---
+5. Add request
+6. Update request
+7. Cancel pending request
+8. Find request by ID
+9. Display requests (Inorder/Preorder/Postorder)
+--- Pending Queue ---
+10. Display pending queue
+11. Complete oldest request
+--- Session History ---
+12. Display session history
+13. Show latest completed session
+14. Undo last completed session
+--- Search and Sort ---
+15. Find tutors by subject
+16. Sort tutors by name
+17. Search tutor by name
+18. Counts
+19. Exit
+Enter your choice: Enter a whole number: 
+Invalid choice
+
+========== Peer Tutoring Platform ==========
+--- Tutors ---
+1. Add tutor
+2. Update tutor
+3. Delete tutor
+4. Display tutors
+--- Requests ---
+5. Add request
+6. Update request
+7. Cancel pending request
+8. Find request by ID
+9. Display requests (Inorder/Preorder/Postorder)
+--- Pending Queue ---
+10. Display pending queue
+11. Complete oldest request
+--- Session History ---
+12. Display session history
+13. Show latest completed session
+14. Undo last completed session
+--- Search and Sort ---
+15. Find tutors by subject
+16. Sort tutors by name
+17. Search tutor by name
+18. Counts
+19. Exit
+Enter your choice: 
+Invalid choice
+
+========== Peer Tutoring Platform ==========
+--- Tutors ---
+1. Add tutor
+2. Update tutor
+3. Delete tutor
+4. Display tutors
+--- Requests ---
+5. Add request
+6. Update request
+7. Cancel pending request
+8. Find request by ID
+9. Display requests (Inorder/Preorder/Postorder)
+--- Pending Queue ---
+10. Display pending queue
+11. Complete oldest request
+--- Session History ---
+12. Display session history
+13. Show latest completed session
+14. Undo last completed session
+--- Search and Sort ---
+15. Find tutors by subject
+16. Sort tutors by name
+17. Search tutor by name
+18. Counts
+19. Exit
+Enter your choice: 
+No tutors
+
+========== Peer Tutoring Platform ==========
+--- Tutors ---
+1. Add tutor
+2. Update tutor
+3. Delete tutor
+4. Display tutors
+--- Requests ---
+5. Add request
+6. Update request
+7. Cancel pending request
+8. Find request by ID
+9. Display requests (Inorder/Preorder/Postorder)
+--- Pending Queue ---
+10. Display pending queue
+11. Complete oldest request
+--- Session History ---
+12. Display session history
+13. Show latest completed session
+14. Undo last completed session
+--- Search and Sort ---
+15. Find tutors by subject
+16. Sort tutors by name
+17. Search tutor by name
+18. Counts
+19. Exit
+Enter your choice: 
+No requests yet
+
+========== Peer Tutoring Platform ==========
+--- Tutors ---
+1. Add tutor
+2. Update tutor
+3. Delete tutor
+4. Display tutors
+--- Requests ---
+5. Add request
+6. Update request
+7. Cancel pending request
+8. Find request by ID
+9. Display requests (Inorder/Preorder/Postorder)
+--- Pending Queue ---
+10. Display pending queue
+11. Complete oldest request
+--- Session History ---
+12. Display session history
+13. Show latest completed session
+14. Undo last completed session
+--- Search and Sort ---
+15. Find tutors by subject
+16. Sort tutors by name
+17. Search tutor by name
+18. Counts
+19. Exit
+Enter your choice: 
+No pending requests
+
+========== Peer Tutoring Platform ==========
+--- Tutors ---
+1. Add tutor
+2. Update tutor
+3. Delete tutor
+4. Display tutors
+--- Requests ---
+5. Add request
+6. Update request
+7. Cancel pending request
+8. Find request by ID
+9. Display requests (Inorder/Preorder/Postorder)
+--- Pending Queue ---
+10. Display pending queue
+11. Complete oldest request
+--- Session History ---
+12. Display session history
+13. Show latest completed session
+14. Undo last completed session
+--- Search and Sort ---
+15. Find tutors by subject
+16. Sort tutors by name
+17. Search tutor by name
+18. Counts
+19. Exit
+Enter your choice: 
+No pending requests
+
+========== Peer Tutoring Platform ==========
+--- Tutors ---
+1. Add tutor
+2. Update tutor
+3. Delete tutor
+4. Display tutors
+--- Requests ---
+5. Add request
+6. Update request
+7. Cancel pending request
+8. Find request by ID
+9. Display requests (Inorder/Preorder/Postorder)
+--- Pending Queue ---
+10. Display pending queue
+11. Complete oldest request
+--- Session History ---
+12. Display session history
+13. Show latest completed session
+14. Undo last completed session
+--- Search and Sort ---
+15. Find tutors by subject
+16. Sort tutors by name
+17. Search tutor by name
+18. Counts
+19. Exit
+Enter your choice: 
+Session history is empty
+
+========== Peer Tutoring Platform ==========
+--- Tutors ---
+1. Add tutor
+2. Update tutor
+3. Delete tutor
+4. Display tutors
+--- Requests ---
+5. Add request
+6. Update request
+7. Cancel pending request
+8. Find request by ID
+9. Display requests (Inorder/Preorder/Postorder)
+--- Pending Queue ---
+10. Display pending queue
+11. Complete oldest request
+--- Session History ---
+12. Display session history
+13. Show latest completed session
+14. Undo last completed session
+--- Search and Sort ---
+15. Find tutors by subject
+16. Sort tutors by name
+17. Search tutor by name
+18. Counts
+19. Exit
+Enter your choice: 
+Session history is empty
+
+========== Peer Tutoring Platform ==========
+--- Tutors ---
+1. Add tutor
+2. Update tutor
+3. Delete tutor
+4. Display tutors
+--- Requests ---
+5. Add request
+6. Update request
+7. Cancel pending request
+8. Find request by ID
+9. Display requests (Inorder/Preorder/Postorder)
+--- Pending Queue ---
+10. Display pending queue
+11. Complete oldest request
+--- Session History ---
+12. Display session history
+13. Show latest completed session
+14. Undo last completed session
+--- Search and Sort ---
+15. Find tutors by subject
+16. Sort tutors by name
+17. Search tutor by name
+18. Counts
+19. Exit
+Enter your choice: 
+No tutors yet
+
+========== Peer Tutoring Platform ==========
+--- Tutors ---
+1. Add tutor
+2. Update tutor
+3. Delete tutor
+4. Display tutors
+--- Requests ---
+5. Add request
+6. Update request
+7. Cancel pending request
+8. Find request by ID
+9. Display requests (Inorder/Preorder/Postorder)
+--- Pending Queue ---
+10. Display pending queue
+11. Complete oldest request
+--- Session History ---
+12. Display session history
+13. Show latest completed session
+14. Undo last completed session
+--- Search and Sort ---
+15. Find tutors by subject
+16. Sort tutors by name
+17. Search tutor by name
+18. Counts
+19. Exit
+Enter your choice: 
+Enter tutor ID: ID must be greater than 0
+Enter tutor ID: ID must be greater than 0
+Enter tutor ID: Enter tutor name: This field cannot be empty
+Enter tutor name: Enter subject: This field cannot be empty
+Enter subject: Tutor added successfully
+
+========== Peer Tutoring Platform ==========
+--- Tutors ---
+1. Add tutor
+2. Update tutor
+3. Delete tutor
+4. Display tutors
+--- Requests ---
+5. Add request
+6. Update request
+7. Cancel pending request
+8. Find request by ID
+9. Display requests (Inorder/Preorder/Postorder)
+--- Pending Queue ---
+10. Display pending queue
+11. Complete oldest request
+--- Session History ---
+12. Display session history
+13. Show latest completed session
+14. Undo last completed session
+--- Search and Sort ---
+15. Find tutors by subject
+16. Sort tutors by name
+17. Search tutor by name
+18. Counts
+19. Exit
+Enter your choice: 
+Enter request ID: ID must be greater than 0
+Enter request ID: Enter student name: Enter subject: Request added. Position in queue: 1
+
+========== Peer Tutoring Platform ==========
+--- Tutors ---
+1. Add tutor
+2. Update tutor
+3. Delete tutor
+4. Display tutors
+--- Requests ---
+5. Add request
+6. Update request
+7. Cancel pending request
+8. Find request by ID
+9. Display requests (Inorder/Preorder/Postorder)
+--- Pending Queue ---
+10. Display pending queue
+11. Complete oldest request
+--- Session History ---
+12. Display session history
+13. Show latest completed session
+14. Undo last completed session
+--- Search and Sort ---
+15. Find tutors by subject
+16. Sort tutors by name
+17. Search tutor by name
+18. Counts
+19. Exit
+Enter your choice: 
+========== Counts ==========
+Tutors (Linked List): 1
+Requests (BST): 1
+Pending requests (Queue): 1
+Completed sessions (Stack): 0
+
+========== Peer Tutoring Platform ==========
+--- Tutors ---
+1. Add tutor
+2. Update tutor
+3. Delete tutor
+4. Display tutors
+--- Requests ---
+5. Add request
+6. Update request
+7. Cancel pending request
+8. Find request by ID
+9. Display requests (Inorder/Preorder/Postorder)
+--- Pending Queue ---
+10. Display pending queue
+11. Complete oldest request
+--- Session History ---
+12. Display session history
+13. Show latest completed session
+14. Undo last completed session
+--- Search and Sort ---
+15. Find tutors by subject
+16. Sort tutors by name
+17. Search tutor by name
+18. Counts
+19. Exit
+Enter your choice: 
+Goodbye

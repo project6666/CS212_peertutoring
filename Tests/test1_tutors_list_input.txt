@@ -1,0 +1,34 @@
+1
+3
+Omar Khaled
+Math
+1
+1
+Sara Adel
+Physics
+1
+2
+Ahmed Ali
+Math
+1
+4
+Layla Hany
+Biology
+1
+1
+4
+2
+1
+Sara Adel
+Chemistry
+3
+4
+4
+15
+Math
+16
+17
+Sara Adel
+17
+Mona
+19
